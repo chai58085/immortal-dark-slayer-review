@@ -1,4 +1,4 @@
-<title>Immortal: Dark Slayer — 复刻 Review</title>
+<title>Immortal: Dark Slayer — Replica Review</title>
 <style>
   :root{
     --bg:#141010; --surface:#1b1512; --surface-2:#241c18;
@@ -41,11 +41,11 @@
   a{color:var(--amber);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--amber) 40%,transparent)}
   a:hover{color:var(--gold)}
   h1,h2,h3{font-family:var(--serif);text-wrap:balance;line-height:1.2;margin:0}
-  .eyebrow{font-family:var(--serif);letter-spacing:.42em;text-transform:uppercase;font-size:12px;color:var(--gold);margin:0 0 14px}
+  .eyebrow{font-family:var(--serif);letter-spacing:.34em;text-transform:uppercase;font-size:12px;color:var(--gold);margin:0 0 14px}
   .title{font-size:clamp(38px,7vw,64px);font-weight:800;letter-spacing:.02em;
     text-shadow:0 2px 30px color-mix(in srgb,var(--arcane) 30%,transparent)}
-  .subtitle{font-size:clamp(17px,3vw,23px);color:var(--blood);letter-spacing:.32em;font-weight:700;margin-top:6px;text-transform:uppercase}
-  .lede{color:var(--muted);margin-top:20px;max-width:62ch;font-size:16.5px}
+  .subtitle{font-size:clamp(15px,2.6vw,21px);color:var(--blood);letter-spacing:.26em;font-weight:700;margin-top:6px;text-transform:uppercase}
+  .lede{color:var(--muted);margin-top:20px;max-width:64ch;font-size:16.5px}
   .rule{height:1px;border:0;margin:34px 0;background:linear-gradient(90deg,transparent,var(--border-strong),transparent)}
   .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
   .chip{font-family:var(--mono);font-size:12.5px;padding:6px 11px;border:1px solid var(--border);border-radius:5px;
@@ -62,13 +62,13 @@
     font-family:var(--mono);font-size:13px;color:var(--gold);font-weight:600}
   ol.systems b{color:var(--text)}
   .twrap{overflow-x:auto;border:1px solid var(--border);border-radius:8px;box-shadow:var(--shadow);margin-top:6px}
-  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:520px}
+  table{border-collapse:collapse;width:100%;font-size:14.5px;min-width:560px}
   th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--border);vertical-align:top}
   thead th{background:var(--surface-2);color:var(--gold);font-family:var(--serif);font-weight:700;letter-spacing:.04em;
     font-size:13px;text-transform:uppercase;position:sticky;top:0}
   tbody tr:last-child td{border-bottom:0}
   tbody tr:nth-child(even){background:color-mix(in srgb,var(--surface) 55%,transparent)}
-  td.item{font-weight:600;color:var(--text);white-space:nowrap}
+  td.item{font-weight:600;color:var(--text)}
   .st{display:inline-block;font-family:var(--mono);font-size:12px;font-weight:700;padding:2px 8px;border-radius:20px;white-space:nowrap}
   .st.ok{color:var(--good);background:color-mix(in srgb,var(--good) 16%,transparent);border:1px solid color-mix(in srgb,var(--good) 45%,transparent)}
   .st.part{color:var(--amber);background:color-mix(in srgb,var(--amber) 15%,transparent);border:1px solid color-mix(in srgb,var(--amber) 45%,transparent)}
@@ -98,135 +98,135 @@
 
 <div class="wrap">
   <header>
-    <p class="eyebrow">Wanaka Dev · 复刻交付 Review</p>
+    <p class="eyebrow">Wanaka Dev · Replica Delivery Review</p>
     <h1 class="title">Immortal: Dark Slayer</h1>
     <div class="subtitle">Fallen Knight · Soulslike Roguelite</div>
-    <p class="lede">俯视角魂系动作砍杀的全功能复刻：扮演堕落骑士，闪避 + 自动挥剑清场，掉币升级、清怪开门、逐层夺回被三邪神窃走的灵魂。原作 AlekseyDead（2025, CrazyGames, Unity WebGL）。</p>
+    <p class="lede">A full-feature replica of a top-down soulslike hack-and-slash: play a fallen knight — dodge and auto-slash to clear rooms, spend coins to upgrade, open the door after each clear, and descend layer by layer to reclaim the soul stolen by three dark gods. Original by AlekseyDead (2025, CrazyGames, Unity WebGL).</p>
     <div class="meta">
-      <span class="chip">项目 <b>prj_0Lv4I2K1XqdWniC</b></span>
-      <span class="chip">checkpoint <b>chk_0Mm68uqOLAnqAMc</b></span>
+      <span class="chip">project <b>prj_0Lv4I2K1XqdWniC</b></span>
+      <span class="chip">checkpoint <b>chk_0MthYCJniUUKcD5</b></span>
       <span class="chip">wall <b>task_1781668678018_09wsi5</b></span>
-      <span class="chip">执行 <b>CHAI</b></span>
-      <span class="chip"><a href="https://studio.dev.wanaka.app/play.html?gameId=gam_0Mm694mgwRKauXs">▶ Play</a></span>
+      <span class="chip">executor <b>CHAI</b></span>
+      <span class="chip"><a href="https://studio.dev.wanaka.app/play.html?gameId=gam_0MthYQqYWZ9PsPe">▶ Play</a></span>
     </div>
   </header>
 
   <hr class="rule">
 
   <section>
-    <h2><span class="ord">Ⅰ</span>做了什么</h2>
-    <p class="sec-sub">单场景 <code>MainScene</code>，<code>scene.logic.ts</code> ≈ 1700 行。稳定核心之上做了 8 大系统。</p>
+    <h2><span class="ord">I</span>What was built</h2>
+    <p class="sec-sub">Single scene <code>MainScene</code>, <code>scene.logic.ts</code> ≈ 1700 lines. Eight major systems on top of the stable core.</p>
     <ol class="systems">
-      <li><b>三职业流派</b> — 狂战士（近战横扫）/ 游侠（远程箭矢连射）/ 魔法师（法球范围爆炸），各自攻击方式、属性乘区、开局加成、专属武器模型。</li>
-      <li><b>清场三选一加成 + 稀有度</b> — 12 种可无限叠加；普通 / 稀有 / 传说加权抽卡，卡面按稀有度分级发光。</li>
-      <li><b>掉落式武器成长</b> — Boss 必掉 + 宝藏房 + 每 12 杀掉武器；每职业 5 档不同武器名（长剑→恶魔之刃），随档换色。</li>
-      <li><b>房间类型</b> — 普通 / 宝藏（撒币无怪）/ 事件（金框精英，血伤翻倍）/ Boss。</li>
-      <li><b>多层地牢</b> — 4 层 × 5 间，逐层 skyTint / 地色 / 亮度 / 火把光 / BGM / 敌人倾向 / 中心魔法阵配色 / 不同 Boss 模型。</li>
-      <li><b>敌人多样化</b> — 杂兵 / 快袭 / 硬肉 + 施法者（远程法弹）+ 自爆怪；逐层加伤。</li>
-      <li><b>Boss 战</b> — 预警 slam（范围伤害 + 屏震）、第 2 层起扇形弹幕、血破 40% 狂暴二阶段（更频 slam + 更密弹幕 + 血红光环）。</li>
-      <li><b>手感 &amp; 反馈层</b> — 连击 / 得分、顶部 Boss 血条、20 格进度条、命中顿帧、击退、伤害飘字、受击红闪、三职业攻击粒子、剧情过场、bestWave 存档。</li>
+      <li><b>Three classes</b> — Berserker (melee sweep) / Ranger (ranged arrow volley) / Mage (exploding orb AoE); each with its own attack style, stat multipliers, starting blessing, and dedicated weapon model.</li>
+      <li><b>Per-clear three-pick blessing + rarity</b> — 12 stackable blessings; common / rare / legendary weighted draw, cards with rarity-graded borders and glow.</li>
+      <li><b>Drop-based weapon growth</b> — bosses always drop, plus treasure rooms and every 12 kills; each class has 5 weapon tiers (Longsword → Demon Blade), tinted by tier.</li>
+      <li><b>Room types</b> — normal / treasure (coin shower, no enemies) / event (gold-framed elites, double HP &amp; damage) / boss.</li>
+      <li><b>Multi-layer dungeon</b> — 4 layers × 5 rooms, per-layer skyTint / ground color / brightness / torch light / BGM / enemy bias / center-rune color, and a different boss model per layer.</li>
+      <li><b>Enemy variety</b> — grunt / runner / brute + casters (ranged spell bolts) + exploders; per-layer damage scaling so late rooms bite.</li>
+      <li><b>Boss fights</b> — telegraphed slam (AoE damage + screen shake), fan-volley from layer 2 on, and an enrage second phase below 40% HP (faster slam + denser volley + blood-red aura).</li>
+      <li><b>Feel &amp; feedback layer</b> — combo/score, top boss health bar, 20-cell run-progress strip, hitstop, knockback, damage numbers, hurt vignette, per-class attack particles, story cutscenes, bestWave save.</li>
     </ol>
   </section>
 
   <section>
-    <h2><span class="ord">Ⅱ</span>核心循环还原度</h2>
-    <p class="sec-sub">对照认领时的核心循环逐项打分。<span class="st ok">✅ 完成</span> <span class="st part">◐ 切薄/迭代中</span></p>
+    <h2><span class="ord">II</span>Core-loop fidelity</h2>
+    <p class="sec-sub">Scored against the core loop as claimed. <span class="st ok">✅ done</span> <span class="st part">◐ thinned / iterating</span></p>
     <div class="twrap">
       <table>
-        <thead><tr><th>项</th><th>状态</th><th>说明</th></tr></thead>
+        <thead><tr><th>Item</th><th>State</th><th>Notes</th></tr></thead>
         <tbody>
-          <tr><td class="item">俯视走位 WASD</td><td><span class="st ok">✅</span></td><td>CharController + topDown 相机（pitch 60）；前/侧速度+加速度等值 → 各向同性丝滑</td></tr>
-          <tr><td class="item">闪避 无敌帧</td><td><span class="st ok">✅</span></td><td>冲刺 + i-frame；冷却有地板防叠满无敌</td></tr>
-          <tr><td class="item">自动挥砍清场</td><td><span class="st ok">✅</span></td><td>近战范围横扫；远程/法师发射弹体；玩家锁定最近敌人</td></tr>
-          <tr><td class="item">掉币升级</td><td><span class="st ok">✅</span></td><td>金币磁吸 + 清场弹窗内伤/血/速三维升级</td></tr>
-          <tr><td class="item">武器成长</td><td><span class="st ok">✅</span></td><td>掉落升档 + 每职业不同武器模型 + 随档换色</td></tr>
-          <tr><td class="item">清场→推进</td><td><span class="st ok">✅</span></td><td>实体北门：清场→加成→门降→走进门→下一间</td></tr>
-          <tr><td class="item">三神祇被动</td><td><span class="st ok">✅</span></td><td>Dora 回血 / Vlac 击杀回血 / Egoism 全属性↑（封顶防雪球）</td></tr>
-          <tr><td class="item">Boss</td><td><span class="st ok">✅</span></td><td>每层末间，逐层不同模型；slam + 弹幕 + 狂暴二阶段</td></tr>
-          <tr><td class="item">魂系死亡</td><td><span class="st ok">✅</span></td><td>HP=0 → R 重开；bestWave + 得分/最高连击存档</td></tr>
-          <tr><td class="item">稀有度 / 房间 / 多层 / 连击</td><td><span class="st ok">✅</span></td><td>创新扩展系统，全部可玩</td></tr>
-          <tr><td class="item">武器朝向精修</td><td><span class="st part">◐</span></td><td>逐把肉眼校准中 — 3D 画布在自动化浏览器黑屏，只能靠导演截图迭代</td></tr>
+          <tr><td class="item">Top-down movement (WASD)</td><td><span class="st ok">✅</span></td><td>CharController + topDown camera (pitch 60); forward/side speed &amp; acceleration equalized → isotropic, smooth</td></tr>
+          <tr><td class="item">Dodge (i-frames)</td><td><span class="st ok">✅</span></td><td>Dash + i-frames; cooldown has a floor to prevent stacking into permanent invulnerability</td></tr>
+          <tr><td class="item">Auto-slash clear</td><td><span class="st ok">✅</span></td><td>Melee range sweep hits all; ranged/mage fire projectiles; player locks facing to nearest enemy</td></tr>
+          <tr><td class="item">Coin upgrades</td><td><span class="st ok">✅</span></td><td>Coin magnet pickup + in-overlay damage/HP/speed upgrades</td></tr>
+          <tr><td class="item">Weapon growth</td><td><span class="st ok">✅</span></td><td>Drop-based tier-up + a distinct weapon model per class + tint by tier</td></tr>
+          <tr><td class="item">Clear → advance</td><td><span class="st ok">✅</span></td><td>Physical north gate: clear → blessing → gate drops → walk into gate → next room</td></tr>
+          <tr><td class="item">Three-god passives</td><td><span class="st ok">✅</span></td><td>Dora heal / Vlac lifesteal-on-kill / Egoism all-stats-up (capped to avoid snowball), folded into the blessing pool</td></tr>
+          <tr><td class="item">Boss</td><td><span class="st ok">✅</span></td><td>Last room of each layer, distinct model per layer; slam + volley + enrage phase</td></tr>
+          <tr><td class="item">Soulslike death</td><td><span class="st ok">✅</span></td><td>HP=0 → R restarts the run; bestWave + score/best-combo saved to localStorage</td></tr>
+          <tr><td class="item">Rarity / rooms / layers / combo</td><td><span class="st ok">✅</span></td><td>Novel extensions, all playable</td></tr>
+          <tr><td class="item">Weapon-orientation polish</td><td><span class="st part">◐</span></td><td>Hand-tuned per weapon — the 3D canvas is black in the automation browser, so this can only be iterated from the director's screenshots</td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
   <section>
-    <h2><span class="ord">Ⅲ</span>用到的 Wanaka 能力</h2>
-    <p class="sec-sub">给下一款同类游戏当选型参考。</p>
+    <h2><span class="ord">III</span>Wanaka capabilities used</h2>
+    <p class="sec-sub">Selection reference for the next game of this kind.</p>
     <ul class="plain">
-      <li><b>移动</b>：<code>b.CharController</code> + <code>moveRelativeToCamera</code>（只平移、不转模型）；视觉朝向单设 <code>forwardAngle</code>；前/侧 speedMax <b>和</b> acceleration 都设等值才各向同性。</li>
-      <li><b>相机</b>：<code>preset:'topDown'</code>（followRotation:none，移动屏幕绝对）+ <code>far</code>；震动 <code>c.camera.brain.shake</code>。</li>
-      <li><b>战斗</b>：<code>obj.health.hit/heal/isDead</code>；命中量到身体边缘 <code>range + bodyRadius(e)</code>（大 Boss 胶囊）；暴击=确定性伪随机。</li>
-      <li><b>弹体</b>：<code>createObject</code> + 模块级数组每帧推进；发光 <code>c.vfx.mesh</code> sphere additive <code>attachTo</code>；<code>killBolt</code> 统一 dispose 防泄漏。</li>
-      <li><b>旋转 / 缩放</b>：<code>obj.rotation={x,y,z}</code> Vec3；<code>obj.scale={x,y,z}</code> 等比（别用 width/height/depth）。</li>
-      <li><b>VFX / 氛围</b>：<code>c.vfx.pointLight/particles/mesh</code>；<code>fx.ssao/bloom/vignette</code>；<code>c.weather</code> 运行时切 skyTint/brightness。</li>
-      <li><b>动画</b>：Model3D 声明 <code>animations:[{loop,name,source}]</code> + <code>PhysicsCharacter3DAnimator</code>；attack 用 <code>playAdditive</code>。</li>
-      <li><b>铺砖 / 音频</b>：<code>inst.grid({origin,columns,rows,cellSize:{x,z}})</code>；<code>r.audio(key,{alwaysLoaded:true})</code> 预加载防卡顿。</li>
-      <li><b>UI / 存档</b>：DOM overlay push <code>window.__idsActions</code>，状态权威留 <code>sceneState</code>；<code>localStorage</code> 存 bestWave。</li>
+      <li><b>Movement</b>: <code>b.CharController</code> + <code>moveRelativeToCamera</code> (translation only, does not rotate the model); set visual yaw separately via <code>forwardAngle</code>; equalize both forward/side <code>speedMax</code> <b>and</b> <code>acceleration</code> for isotropic feel.</li>
+      <li><b>Camera</b>: declare <code>preset:'topDown'</code> (followRotation:none, so movement is screen-absolute) + <code>far</code>; shake via <code>c.camera.brain.shake</code>.</li>
+      <li><b>Combat</b>: <code>obj.health.hit/heal/isDead</code>; measure hits to the body edge <code>range + bodyRadius(e)</code> (large bosses have a wide capsule); crits via deterministic PRNG.</li>
+      <li><b>Projectiles</b>: <code>createObject('BoltArrow'|'BoltOrb', {x,y,z})</code> + a module-level array advanced each frame; glow via <code>c.vfx.mesh</code> additive sphere <code>attachTo</code>; <code>killBolt</code> unifies <code>dispose(fx)+destroy()</code> to avoid leaks.</li>
+      <li><b>Rotation / scale</b>: <code>obj.rotation={x:pitch,y:yaw,z:roll}</code> Vec3 (there are no rotationX/Y/Z properties); <code>obj.scale={x,y,z}</code> for uniform scale (not width/height/depth).</li>
+      <li><b>VFX / atmosphere</b>: <code>c.vfx.pointLight/particles/mesh</code>; <code>fx.ssao/bloom/vignette</code>; <code>c.weather</code> to switch skyTint/brightness at runtime.</li>
+      <li><b>Animation</b>: Model3D declares <code>animations:[{loop,name,source}]</code> + <code>PhysicsCharacter3DAnimator</code>; attack via <code>playAdditive</code>.</li>
+      <li><b>Tiling / audio</b>: <code>inst.grid({origin,columns,rows,cellSize:{x,z}})</code>; <code>r.audio(key,{alwaysLoaded:true})</code> to preload and avoid first-play hitches.</li>
+      <li><b>UI / save</b>: DOM overlay pushes to <code>window.__idsActions</code>, authority stays in <code>sceneState</code>; bestWave in <code>localStorage</code>.</li>
     </ul>
   </section>
 
   <section>
-    <h2><span class="ord">Ⅳ</span>踩的坑</h2>
-    <p class="sec-sub"><span class="tag" style="position:static">引擎层</span> = 引擎行为/API 陷阱，后续进 engine-notes。多数「静默失效」类只有真窗口才暴露。</p>
+    <h2><span class="ord">IV</span>Pitfalls hit</h2>
+    <p class="sec-sub"><span class="tag" style="position:static">engine</span> = an engine behavior/API trap, to fold into engine-notes. Most "silent no-op" ones only surface in a real window.</p>
     <div class="pits">
-      <div class="pit eng"><h4>引擎无 rotationX/Y/Z 属性 <span class="tag">引擎层</span></h4><p><b>现象</b>：<code>(obj as any).rotationX=…</code> 静默失效，武器/射弹永不旋转、剑立着。<b>根因</b>：只有 <code>obj.rotation</code>(Vec3) + setRotationX/Y/Z()。<b>修复</b>：全改 Vec3。真窗口暴露。</p></div>
-      <div class="pit eng"><h4>runtime width=height=depth 绕过 keepAspectRatio <span class="tag">引擎层</span></h4><p><b>现象</b>：编辑器正常、进游戏细长剑被压成方块。<b>根因</b>：runtime 直接写包围盒。<b>修复</b>：用 <code>obj.scale</code> 等比。</p></div>
-      <div class="pit eng"><h4>手持 GLB 原点在把手/角落 <span class="tag">引擎层</span></h4><p><b>现象</b>：武器渲染极小。<b>根因</b>：空白算进包围盒。<b>修复</b>：声明 <code>originLocation/centerLocation:'ObjectCenter'</code>。</p></div>
-      <div class="pit eng"><h4>moveRelativeToCamera 只驱动平移 <span class="tag">引擎层认知</span></h4><p><b>现象</b>：一度以为「面敌污染移动」。<b>根因</b>：平移与 forwardAngle 无关，旧「移动受角度影响」其实是前/侧加速度不等 + 位置差算朝向的视觉乱转。<b>修复</b>：facing 锁最近敌人 + 加速度等值。</p></div>
-      <div class="pit eng"><h4>Cube3D tint 是 "R;G;B" 分号格式 <span class="tag">引擎层</span></h4><p><b>现象</b>：逐层地色从没生效。<b>根因</b>：传了 hex。<b>修复</b>：<code>hexToRgbStr</code>。子 agent 审查暴露。</p></div>
-      <div class="pit eng"><h4>Model3D 缺 animations 声明 → 没走路动画 <span class="tag">引擎层</span></h4><p><b>根因</b>：animator 没有可播 clip。<b>修复</b>：声明 <code>animations:[{loop,name,source}]</code>（注意 as const 会变 readonly tuple）。</p></div>
-      <div class="pit"><h4>大体型 Boss 打不到</h4><p><b>根因</b>：物理胶囊半径大，玩家被挡在 range 外。<b>修复</b>：命中量到 <code>range + bodyRadius(e)</code>。真窗口暴露。</p></div>
-      <div class="pit eng"><h4>真窗口 3D 画布黑屏 <span class="tag">工具限制</span></h4><p><b>根因</b>：WebGPU 无头不合成。<b>应对</b>：读 DOM HUD + <code>__wanaka_runtime_game</code> 探针 + CDP trusted 键验证「状态确实变了」；但模型外观/朝向只能靠导演肉眼。</p></div>
+      <div class="pit eng"><h4>No rotationX/Y/Z properties <span class="tag">engine</span></h4><p><b>Symptom</b>: <code>(obj as any).rotationX=…</code> silently no-ops; weapons/projectiles never rotate, sword stands upright. <b>Cause</b>: only <code>obj.rotation</code> (Vec3) + setRotationX/Y/Z() exist. <b>Fix</b>: switch everything to the Vec3. Surfaced in a real window.</p></div>
+      <div class="pit eng"><h4>Runtime width=height=depth bypasses keepAspectRatio <span class="tag">engine</span></h4><p><b>Symptom</b>: fine in the editor, squashed into a cube in-game (thin sword → block). <b>Cause</b>: runtime writes the raw bbox. <b>Fix</b>: use <code>obj.scale</code> for uniform scaling.</p></div>
+      <div class="pit eng"><h4>Handheld GLB origin at the grip/corner <span class="tag">engine</span></h4><p><b>Symptom</b>: weapon renders tiny. <b>Cause</b>: empty space counts into the bounding box. <b>Fix</b>: declare <code>originLocation/centerLocation:'ObjectCenter'</code>.</p></div>
+      <div class="pit eng"><h4>moveRelativeToCamera is translation only <span class="tag">engine insight</span></h4><p><b>Symptom</b>: briefly assumed "facing pollutes movement." <b>Cause</b>: translation is independent of forwardAngle; the old "movement affected by angle" was actually unequal forward/side acceleration + a jittery position-delta facing. <b>Fix</b>: lock facing to nearest enemy + equalize acceleration.</p></div>
+      <div class="pit eng"><h4>Cube3D tint is "R;G;B" (semicolons) <span class="tag">engine</span></h4><p><b>Symptom</b>: per-layer floor color never took effect. <b>Cause</b>: a hex string was passed. <b>Fix</b>: <code>hexToRgbStr</code>. Found by a subagent review.</p></div>
+      <div class="pit eng"><h4>Model3D missing animations → no walk cycle <span class="tag">engine</span></h4><p><b>Cause</b>: the animator has no clip to play. <b>Fix</b>: declare <code>animations:[{loop,name,source}]</code> (note: <code>as const</code> turns the array into a readonly tuple that fails the type).</p></div>
+      <div class="pit"><h4>Large boss unhittable</h4><p><b>Cause</b>: the physics capsule keeps the player outside melee range at the center. <b>Fix</b>: measure hits to <code>range + bodyRadius(e)</code>. Surfaced in a real window.</p></div>
+      <div class="pit eng"><h4>Real-window 3D canvas is black <span class="tag">tooling limit</span></h4><p><b>Cause</b>: WebGPU doesn't composite headless. <b>Workaround</b>: read the DOM HUD + <code>__wanaka_runtime_game</code> probe + CDP trusted keys to verify state actually changed; but model appearance/orientation is purely visual and can only be checked by the director's eye.</p></div>
     </div>
 
     <div class="twrap" style="margin-top:16px">
       <table>
-        <thead><tr><th>坑</th><th>发现方式</th><th>自动可检测</th></tr></thead>
+        <thead><tr><th>Pitfall</th><th>How found</th><th>Auto-detectable</th></tr></thead>
         <tbody>
-          <tr><td>无 rotationX/Y/Z 属性</td><td>真窗口</td><td><span class="st no">否（静默）</span></td></tr>
-          <tr><td>width/height/depth 压扁</td><td>真窗口</td><td><span class="st no">否</span></td></tr>
-          <tr><td>手持 GLB 原点</td><td>真窗口</td><td><span class="st no">否</span></td></tr>
-          <tr><td>moveRelativeToCamera 只平移</td><td>查 .d.ts + 真窗口</td><td><span class="st no">否</span></td></tr>
-          <tr><td>Cube3D tint 分号格式</td><td>子 agent 审查</td><td><span class="st no">否</span></td></tr>
-          <tr><td>Model3D 缺 animations</td><td>真窗口</td><td><span class="st part">部分</span></td></tr>
-          <tr><td>Boss bodyRadius 命中</td><td>真窗口</td><td><span class="st no">否</span></td></tr>
-          <tr><td>inst.grid cellSize 类型</td><td>compile</td><td><span class="st ok">是</span></td></tr>
-          <tr><td>layerTheme(0) 越界</td><td>代码审查</td><td><span class="st part">部分</span></td></tr>
-          <tr><td>deploy HEAD 漂移</td><td>deploy 报错</td><td><span class="st ok">是</span></td></tr>
-          <tr><td>3D 画布黑屏</td><td>真窗口</td><td><span class="st no">否</span></td></tr>
+          <tr><td>No rotationX/Y/Z props</td><td>real window</td><td><span class="st no">no (silent)</span></td></tr>
+          <tr><td>width/height/depth squash</td><td>real window</td><td><span class="st no">no</span></td></tr>
+          <tr><td>handheld GLB origin</td><td>real window</td><td><span class="st no">no</span></td></tr>
+          <tr><td>moveRelativeToCamera translation-only</td><td>.d.ts + real window</td><td><span class="st no">no</span></td></tr>
+          <tr><td>Cube3D tint semicolon format</td><td>subagent review</td><td><span class="st no">no</span></td></tr>
+          <tr><td>Model3D missing animations</td><td>real window</td><td><span class="st part">partial</span></td></tr>
+          <tr><td>boss bodyRadius hit</td><td>real window</td><td><span class="st no">no</span></td></tr>
+          <tr><td>inst.grid cellSize type</td><td>compile</td><td><span class="st ok">yes</span></td></tr>
+          <tr><td>layerTheme(0) out of range</td><td>code review</td><td><span class="st part">partial</span></td></tr>
+          <tr><td>deploy HEAD drift</td><td>deploy error</td><td><span class="st ok">yes</span></td></tr>
+          <tr><td>3D canvas black</td><td>real window</td><td><span class="st no">no</span></td></tr>
         </tbody>
       </table>
     </div>
   </section>
 
   <section>
-    <h2><span class="ord">Ⅴ</span>与原作差距</h2>
+    <h2><span class="ord">V</span>Gaps vs the original</h2>
     <ul class="plain">
-      <li><b>武器朝向精修中</b> — 3D 画布在我侧黑屏，武器手持角度靠导演逐把截图迭代，尚未全部到位。</li>
-      <li><b>敌人 AI</b> — 简单追击 + 接触前摇，非原作 NavMesh 寻路（竞技场无障碍，影响小）。</li>
-      <li><b>地图几何</b> — 4 层靠光照/氛围/敌人/Boss 区分，竞技场几何本体相同（未逐层换布局）。</li>
-      <li><b>美术资产</b> — 用 KayKit 骷髅/恶魔系（版权考量用 CC 资产），非原作专有造型；已接 Sketchfab，自定义 GLB 托管+接入为后续。</li>
-      <li>原作移动端 / iOS 平台特性不在范围。</li>
+      <li><b>Weapon orientation still being polished</b> — the 3D canvas is black on the automation side, so handheld angles are iterated per weapon from the director's screenshots and aren't all dialed in yet.</li>
+      <li><b>Enemy AI</b> — simple chase + contact wind-up, not the original's NavMesh pathfinding (the arena has no obstacles, so impact is small).</li>
+      <li><b>Map geometry</b> — the 4 layers are differentiated by lighting/atmosphere/enemies/boss; the arena geometry itself is shared (no per-layer layout changes).</li>
+      <li><b>Art assets</b> — KayKit skeleton/demon sets (CC assets, for licensing reasons), not the original's bespoke look; Sketchfab is wired up but custom-GLB hosting + integration remains a follow-up.</li>
+      <li>The original's mobile / iOS platform features are out of scope.</li>
     </ul>
   </section>
 
   <section>
-    <h2><span class="ord">Ⅵ</span>Demo 怎么玩</h2>
+    <h2><span class="ord">VI</span>How to play the demo</h2>
     <ol class="demo">
-      <li>打开 <a href="https://studio.dev.wanaka.app/play.html?gameId=gam_0Mm694mgwRKauXs">Play URL</a>（或编辑器 → Preview mode）→ 点一下画面给焦点。</li>
-      <li><b>选流派</b>：⚔ 狂战士（近战高血吸血）/ 🏹 游侠（远程连射）/ ✦ 魔法师（法球爆炸）。</li>
-      <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移动，<kbd>Shift</kbd> 闪避（无敌帧）；靠近敌人自动攻击，自动面向最近敌人。</li>
-      <li>杀怪掉金币磁吸拾取；连杀攒连击/得分（右侧计数）。</li>
-      <li>每间清场三选一加成（可叠加，传说卡发光）+ 弹窗内花币升级 → 北门开 → 走进门去下一间（底部进度条看进度）。</li>
-      <li>房间类型：宝藏房(撒币) / 事件房(金框精英) / 每层第 5 间 Boss（顶部血条；红光预警 slam 用闪避躲；血破 40% 狂暴）。</li>
-      <li>4 层（腐骨墓穴 → 寒霜回廊 → 熔岩深渊 → 虚空王座）。清掉第 4 层 Boss = 通关结局。死亡按 <kbd>R</kbd> 重开。</li>
+      <li>Open the <a href="https://studio.dev.wanaka.app/play.html?gameId=gam_0MthYQqYWZ9PsPe">Play URL</a> (or the editor → Preview mode) → click the view once to give it focus.</li>
+      <li><b>Pick a class</b>: ⚔ Berserker (melee, high HP, lifesteal) / 🏹 Ranger (ranged volley) / ✦ Mage (exploding orbs).</li>
+      <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move, <kbd>Shift</kbd> to dodge (i-frames); attack auto-fires near enemies, facing locks to the nearest.</li>
+      <li>Kills drop coins (magnet pickup); chain kills to build combo/score (right-side counter).</li>
+      <li>After each clear, pick 1 of 3 blessings (stackable; legendary cards glow) + spend coins in the same overlay → the north gate opens → walk in for the next room (the bottom 20-cell strip tracks progress).</li>
+      <li>Room types: treasure (coin shower, no enemies) / event (gold-framed elites) / every 5th room a boss (top health bar; dodge the red-telegraphed slam; enrages below 40% HP).</li>
+      <li>4 layers (Rotting Crypt → Frost Corridor → Lava Abyss → Void Throne), each swapping atmosphere/enemies/boss/cutscene. Clear the layer-4 boss for the ending. Press <kbd>R</kbd> to restart on death.</li>
     </ol>
   </section>
 
   <footer>
-    <span>Immortal: Dark Slayer · Wanaka 复刻</span>
-    <span>chk_0Mm68uqOLAnqAMc</span>
+    <span>Immortal: Dark Slayer · Wanaka replica</span>
+    <span>chk_0MthYCJniUUKcD5</span>
   </footer>
 </div>
